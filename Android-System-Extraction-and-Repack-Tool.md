@@ -1,4 +1,3 @@
-# Android System Extraction and Repack Tool #
 
 ***Version*** 
 >1.6
@@ -21,11 +20,3 @@ Make sure that  **android_system_extraction_and_repack_tool** is located at **De
 >6. Use "y" from menu to repack, which the complete new **"system.new.dat", "system.patch.dat" & "system.transfer.list"** will be located at **"Finish-new.dat"** folder
 >7. Done !
 
-
-**Downloads**
- 
-[Here](https://www.androidfilehost.com/?fid=745425885120754682)
-
-[Here](https://github.com/iykequame/Android_System_Extraction_and_Repack_Tool/releases/tag/v1.6)
-
-[Direct DL](https://github.com/iykequame/Android_System_Extraction_and_Repack_Tool/releases/download/v1.6/Android_System_Extraction_and_Repack_Tool.zip)
